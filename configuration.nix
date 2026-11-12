@@ -111,6 +111,7 @@ gdb
 vscode
 dnsmasq
 onlyoffice-desktopeditors
+mediainfo-gui
 inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
 ];
 
