@@ -71,7 +71,6 @@
 
   };
 
-
   # Define a user account. Don't forget to set a password with ‘passwd’.
   users.users."matteo" = {
     isNormalUser = true;
@@ -112,6 +111,7 @@ vscode
 dnsmasq
 onlyoffice-desktopeditors
 mediainfo-gui
+python3
 inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
 ];
 
