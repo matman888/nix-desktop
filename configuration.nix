@@ -112,6 +112,7 @@ dnsmasq
 onlyoffice-desktopeditors
 mediainfo-gui
 python3
+inputs.helium.packages.${system}.default
 inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
 ];
 
