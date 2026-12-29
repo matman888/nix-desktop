@@ -94,7 +94,6 @@
 [
  vim
 pciutils
-git
 wget
 fastfetch
 distrobox
